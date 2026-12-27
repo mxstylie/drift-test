@@ -1,0 +1,34 @@
+DRIFT TEST - WHAT IS NEW
+
+alpha8
+- This page: you see what is new the first time you start a new version
+- The whole sim is louder
+
+alpha7
+- Working gauges in all 3 cars: speed, revs, gear, horsepower, shift lights, boost or gas, tire temperatures
+- New steering wheels, dashboards and window trims. No more gaps in the interior
+- Mirrors sit lower, on the door, like on a real car
+- Tuning in the main menu and the pause menu, with ready setups: Normal, Easy, Big angle, Grip
+- This list
+
+alpha6
+- Logitech pedals work together with a Moza or Fanatec wheel
+- A second version of the Moza R12 is recognized
+- The wheel page shows buttons up to 39
+
+alpha5
+- Englishtown, a basic version (track and hills only)
+- Third car has a V10
+- Moza R12 with the RS V2 rim: force feedback and buttons
+- Wheel found / not found in the menu
+
+alpha3 and alpha4
+- Engine, turbo and tire sounds for every car
+- Force feedback and sound in one build
+
+alpha2
+- Force feedback for the Logitech G29
+- Main menu
+
+alpha1
+- First build: 3 cars, test pad, drift scores, no force feedback
