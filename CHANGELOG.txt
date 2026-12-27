@@ -1,15 +1,12 @@
 DRIFT TEST - WHAT IS NEW
 
 alpha8
-- This page: you see what is new the first time you start a new version
-- The whole sim is louder
-
-alpha7
 - Working gauges in all 3 cars: speed, revs, gear, horsepower, shift lights, boost or gas, tire temperatures
 - New steering wheels, dashboards and window trims. No more gaps in the interior
 - Mirrors sit lower, on the door, like on a real car
 - Tuning in the main menu and the pause menu, with ready setups: Normal, Easy, Big angle, Grip
-- This list
+- The whole sim is louder: turn your speakers down first
+- This page: you see what is new the first time you start a new version
 
 alpha6
 - Logitech pedals work together with a Moza or Fanatec wheel
