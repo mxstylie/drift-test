@@ -1,5 +1,14 @@
 DRIFT TEST - WHAT IS NEW
 
+alpha9
+- All new tires: heat, wear and grip in 3 strips across every tire, rubber that sticks and then slides, air that warms up
+- The tires are checked against real tire data, in the game too (press T while driving)
+- The cars feel calmer: the rear holds better and lets go more slowly
+- Keyboard and gamepad: no more jumpy steering at speed, full lock is still there to catch a slide
+- Future V10: calmer steering
+- Moza CRP2 pedals on their own USB cable, with any wheel
+- Logitech wheels are out for now. Their pedals still work next to a Moza
+
 alpha8
 - Working gauges in all 3 cars: speed, revs, gear, horsepower, shift lights, boost or gas, tire temperatures
 - New steering wheels, dashboards and window trims. No more gaps in the interior
